@@ -1,0 +1,2 @@
+# fastfetch
+personal fastfetch config
