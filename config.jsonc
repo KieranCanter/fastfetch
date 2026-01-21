@@ -151,12 +151,12 @@
             "showSpeed": true,
             "format": "{ipv4} ({ifname}) [{speed}]",
         },
-        {
-            "type": "break",
-        },
+        "break",
         {
             "type": "custom",
             "format": "{#30}󰊠  {#31}󰊠  {#32}󰊠  {#33}󰊠  {#34}󰊠  {#35}󰊠  {#36}󰊠  {#37}󰊠",
-        }
+        },
+        "break",
+        "break",
     ]
 }
